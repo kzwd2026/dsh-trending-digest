@@ -11,10 +11,10 @@
   ],
   "count": 74,
   "degraded": false,
-  "contentHash": "sha256:b051122056056a0b6159bf05ed777087299315c4a2487a7816a8c2e879cb009f",
+  "contentHash": "sha256:5c37647451ed071905a1abf34b26e87e877591d36dd0b3e8d25320d3725c50d2",
   "contentHashAlgo": "jcs-sha256-v1",
   "coreVersion": "0.13.4",
-  "generatedAt": "2026-12-09T05:25:35.5223744Z",
+  "generatedAt": "2026-12-09T05:26:46.1586418Z",
   "repos": [
     {
       "fullName": "ChromeDevTools/chrome-devtools-mcp",
@@ -26,7 +26,7 @@
       "forks": 5261,
       "rank": 1,
       "source": "trending-html",
-      "summary": "为编码智能体提供 Chrome DevTools 调试与页面检查能力的 MCP 服务。",
+      "summary": "将 Chrome 开发者工具封装为 MCP 服务，供编码智能体调试和检查网页。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -40,7 +40,7 @@
       "forks": 979,
       "rank": 2,
       "source": "trending-html",
-      "summary": "把流程、想法或问题整理成以文件夹结构为载体的智能体工作区，也可重构现有目录。",
+      "summary": "将流程、创意或问题设计为以文件夹结构承载的智能体架构工作区，并支持重组现有目录。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -49,12 +49,12 @@
       "url": "https://github.com/helm/helm",
       "description": "The Kubernetes Package Manager",
       "language": "go",
-      "stars": 30769,
+      "stars": 30770,
       "starsInPeriod": 23,
       "forks": 7994,
       "rank": 3,
       "source": "trending-html",
-      "summary": "Kubernetes 包管理器，用 Chart 打包、版本化并部署应用配置。",
+      "summary": "Kubernetes 包管理器，用 Chart 定义、安装和升级集群应用，简化部署与版本管理。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -63,12 +63,12 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "rust",
-      "stars": 13478,
+      "stars": 13481,
       "starsInPeriod": 1409,
       "forks": 1140,
       "rank": 4,
       "source": "trending-html",
-      "summary": "开源推理引擎，将模型拆分到 GPU、内存与 SSD，让普通 Mac 和 PC 也能本地运行。",
+      "summary": "开源推理引擎，将模型拆分到 GPU、内存和 SSD，让普通 Mac 与 PC 也能本地运行大模型。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -82,7 +82,7 @@
       "forks": 867,
       "rank": 5,
       "source": "trending-html",
-      "summary": "基于 GitOps Toolkit 的 Kubernetes 持续交付方案，以 Git 声明式管理集群部署。",
+      "summary": "基于 GitOps Toolkit 的 Kubernetes 持续交付方案，用声明式配置自动同步和部署集群变更。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -96,7 +96,7 @@
       "forks": 14904,
       "rank": 6,
       "source": "trending-html",
-      "summary": "从零学习 AI 工程的教学项目，覆盖动手构建到交付可用 AI 应用的流程。",
+      "summary": "面向 AI 工程学习者的实践教程，覆盖从理解、构建到交付 AI 应用的完整路径。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -110,7 +110,7 @@
       "forks": 3283,
       "rank": 7,
       "source": "trending-html",
-      "summary": "Rust 官方包管理与构建工具，负责依赖解析、编译和发布 crate。",
+      "summary": "Rust 官方包管理器，负责依赖解析、下载、编译与发布，是 Rust 项目构建的核心工具。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -124,7 +124,7 @@
       "forks": 9868,
       "rank": 8,
       "source": "trending-html",
-      "summary": "多智能体编排框架，支持群体协作、自动化工作流以及记忆与 RAG 集成。",
+      "summary": "面向多智能体应用的编排框架，支持群体协作、自主工作流与对话系统，并集成记忆和 RAG。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -138,7 +138,7 @@
       "forks": 1839,
       "rank": 9,
       "source": "trending-html",
-      "summary": "面向红队的自主攻击智能体，用于自动化执行渗透测试任务。",
+      "summary": "面向红队演练的自主黑客智能体，辅助自动化执行攻击性安全测试任务。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -152,7 +152,7 @@
       "forks": 328,
       "rank": 10,
       "source": "trending-html",
-      "summary": "用 Rust 编写的邮件客户端，主打快速启动与低内存占用。",
+      "summary": "用 Rust 打造的轻量邮件客户端，强调快速启动、原生性能和低内存占用。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -166,7 +166,7 @@
       "forks": 3277,
       "rank": 11,
       "source": "trending-html",
-      "summary": "面向企业运维的容器管理平台，统一部署、监控和维护多套 Kubernetes 集群。",
+      "summary": "面向运维团队的容器管理平台，统一部署和监控多个 Kubernetes 集群并管理访问权限。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -180,7 +180,7 @@
       "forks": 1698,
       "rank": 12,
       "source": "trending-html",
-      "summary": "为生成式 UI 定义开放标准的 TypeScript 项目，让模型动态生成可交互界面。",
+      "summary": "生成式 UI 的开放标准，让开发者用模型输出动态生成界面，附规范与工具支持。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -189,12 +189,12 @@
       "url": "https://github.com/goharbor/harbor",
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "go",
-      "stars": 30087,
+      "stars": 30088,
       "starsInPeriod": 24,
       "forks": 5507,
       "rank": 13,
       "source": "trending-html",
-      "summary": "开源容器镜像与 OCI 制品仓库，内置策略、角色权限、漏洞扫描与签名。",
+      "summary": "CNCF 毕业的容器镜像仓库，为企业提供镜像与 OCI 制品的权限控制、漏洞扫描和签名。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -208,7 +208,7 @@
       "forks": 2975,
       "rank": 14,
       "source": "trending-html",
-      "summary": "面向大型前端与全栈项目的 monorepo 构建平台，优化构建缓存与 CI 扩展。",
+      "summary": "面向大型前端与全栈团队的 monorepo 平台，优化构建、扩展 CI 并自动修复失败的 PR。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -222,7 +222,7 @@
       "forks": 16665,
       "rank": 15,
       "source": "trending-html",
-      "summary": "Rust 语言及其编译器与标准库，主打内存安全与高性能系统编程。",
+      "summary": "Rust 语言及其工具链，以内存安全和高性能著称，适合系统级与高可靠性软件开发。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -236,7 +236,7 @@
       "forks": 7951,
       "rank": 16,
       "source": "trending-html",
-      "summary": "本地运行与训练大模型、扩散模型的图形界面，支持多种量化格式与主流模型。",
+      "summary": "本地运行与训练大语言模型和扩散模型的界面工具，兼容 GGUF、MLX 等多种模型格式。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -244,12 +244,12 @@
       "fullName": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "language": "python",
-      "stars": 22279,
+      "stars": 22280,
       "starsInPeriod": 247,
       "forks": 3291,
       "rank": 17,
       "source": "trending-html",
-      "summary": "暂无官方描述，基于 Python 实现，具体用途需查阅仓库 README。",
+      "summary": "仓库未提供描述，具体功能与适用场景需查阅 README 和项目文档。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -263,7 +263,7 @@
       "forks": 5122,
       "rank": 18,
       "source": "trending-html",
-      "summary": "强约定式代码格式化工具，统一多语言代码风格，可接入编辑器与 CI。",
+      "summary": "强约定式代码格式化工具，统一多种语言的代码风格，减少团队格式争论。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -277,7 +277,7 @@
       "forks": 11157,
       "rank": 19,
       "source": "trending-html",
-      "summary": "开源监控系统与时序数据库，负责指标采集、查询与告警规则计算。",
+      "summary": "开源监控系统与时序数据库，用于采集指标、配置告警并观测服务运行状态。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -291,7 +291,7 @@
       "forks": 21977,
       "rank": 20,
       "source": "trending-html",
-      "summary": "可自托管的开源远程桌面工具，作为 TeamViewer 的替代方案。",
+      "summary": "可自托管的开源远程桌面应用，作为 TeamViewer 的替代方案，支持远程控制与协作。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -305,7 +305,7 @@
       "forks": 5872,
       "rank": 21,
       "source": "trending-html",
-      "summary": "面向 TypeScript 开发者的 AI 工具包，用于构建 AI 应用与智能体。",
+      "summary": "面向 TypeScript 开发者的 AI 应用开发工具包，可用于构建 AI 功能与智能体。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -319,7 +319,7 @@
       "forks": 3429,
       "rank": 22,
       "source": "trending-html",
-      "summary": "Rust 编写的命令行文本搜索工具，递归遍历目录并自动遵循 gitignore 规则。",
+      "summary": "命令行文本搜索工具，递归目录并按正则匹配，自动遵循 .gitignore 规则。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -333,7 +333,7 @@
       "forks": 4270,
       "rank": 23,
       "source": "trending-html",
-      "summary": "受 Prometheus 启发的日志聚合系统，用标签索引日志并提供查询能力。",
+      "summary": "受 Prometheus 启发的日志聚合系统，帮助团队集中采集、查询和监控日志。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -347,7 +347,7 @@
       "forks": 9158,
       "rank": 24,
       "source": "trending-html",
-      "summary": "可自托管的开源团队协作与即时通讯平台，覆盖开发全流程沟通。",
+      "summary": "开源团队协作平台，面向注重安全的组织，支持在软件开发全流程中沟通协同。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -361,7 +361,7 @@
       "forks": 25919,
       "rank": 25,
       "source": "trending-html",
-      "summary": "高吞吐、省显存的大模型推理与服务引擎，面向模型部署与线上服务。",
+      "summary": "面向大语言模型的高吞吐、内存高效推理与服务引擎，适合部署和扩展模型推理。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -375,7 +375,7 @@
       "forks": 2912,
       "rank": 26,
       "source": "trending-html",
-      "summary": "开源密钥与证书管理平台，集中保管敏感凭据并管控访问权限。",
+      "summary": "开源密钥与证书管理平台，帮助团队集中保护敏感凭据、访问权限及 AI 代理。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -389,7 +389,7 @@
       "forks": 4849,
       "rank": 27,
       "source": "trending-html",
-      "summary": "密钥管理与加密即服务平台，提供敏感凭据存储和特权访问控制。",
+      "summary": "用于密钥管理、加密服务和特权访问控制的基础设施安全工具，面向运维与安全团队。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -403,7 +403,7 @@
       "forks": 1871,
       "rank": 28,
       "source": "trending-html",
-      "summary": "Rust 生态的底层异步 HTTP 库，为客户端与服务端提供协议实现。",
+      "summary": "Rust 的 HTTP 库，为开发者构建客户端与服务端网络应用提供底层支持。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -417,7 +417,7 @@
       "forks": 10796,
       "rank": 29,
       "source": "trending-html",
-      "summary": "开源团队聊天服务端与网页应用，以话题式对话帮助团队保持专注。",
+      "summary": "开源团队聊天服务端与网页应用，帮助团队减少干扰、保持专注协作。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -431,7 +431,7 @@
       "forks": 13918,
       "rank": 30,
       "source": "trending-html",
-      "summary": "汇集 Go 框架、库与工具的精选清单，供开发者检索与选型参考。",
+      "summary": "汇总 Go 语言框架、库和软件的资源清单，方便开发者查找和筛选常用工具。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -442,10 +442,10 @@
       "language": "python",
       "stars": 65597,
       "starsInPeriod": 303,
-      "forks": 3866,
+      "forks": 3867,
       "rank": 31,
       "source": "trending-html",
-      "summary": "面向编码助手用户的输出规范技能，让回答先给结论、减少冗长铺垫。",
+      "summary": "让编码代理先给结论、不把答案埋在冗长输出里的技能，适合需要简洁回复的开发者。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -459,7 +459,7 @@
       "forks": 207,
       "rank": 32,
       "source": "trending-html",
-      "summary": "基于 Rust 的终端网络诊断工具，可查看流量、连接与网络行为。",
+      "summary": "Rust 编写的终端网络诊断工具，可查看流量、连接与网络行为，便于排查网络问题。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -473,7 +473,7 @@
       "forks": 1688,
       "rank": 33,
       "source": "trending-html",
-      "summary": "将整个代码仓库打包成单个适合 AI 读取的文件，便于投喂给大模型分析。",
+      "summary": "把整个代码仓库打包成单个 AI 友好文件，方便作为上下文输入给大模型等工具。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -482,12 +482,12 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026 Anthropic compatible.",
       "language": "go",
-      "stars": 58977,
+      "stars": 58978,
       "starsInPeriod": 278,
       "forks": 4664,
       "rank": 34,
       "source": "trending-html",
-      "summary": "阿里规模的混合架构代码审查工具，结合确定性流水线与 LLM 代理生成行级评论。",
+      "summary": "阿里大规模验证的代码审查工具，确定性流水线结合 LLM 代理，输出精确到行的评论并内置多语言安全规则。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -496,12 +496,12 @@
       "url": "https://github.com/elastic/elasticsearch",
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "java",
-      "stars": 79134,
+      "stars": 79135,
       "starsInPeriod": 18,
       "forks": 26180,
       "rank": 35,
       "source": "trending-html",
-      "summary": "分布式 RESTful 搜索与分析引擎，为海量数据提供全文检索和聚合查询。",
+      "summary": "开源分布式 RESTful 搜索引擎，为全文检索、日志分析等海量数据查询场景提供基础能力。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -515,7 +515,7 @@
       "forks": 8673,
       "rank": 36,
       "source": "trending-html",
-      "summary": "Elasticsearch 的可视化分析界面，用于数据查询、图表展示与探索。",
+      "summary": "Elasticsearch 的可视化与数据探索界面，用于检索、图表展示和监控各类数据。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -529,7 +529,7 @@
       "forks": 1908,
       "rank": 37,
       "source": "trending-html",
-      "summary": "生产级多平台智能机器人开发平台，支持主流 IM 接入、知识库与插件编排。",
+      "summary": "生产级多平台智能机器人开发平台，支持 Agent、知识库与插件，可接入 Discord、微信、飞书等 IM。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -543,7 +543,7 @@
       "forks": 2637,
       "rank": 38,
       "source": "trending-html",
-      "summary": "为计算机使用智能体提供跨系统沙箱、驱动与基准，支持训练和评测。",
+      "summary": "开源的计算机使用驱动、跨系统沙箱与评测基准，用于训练、评估代理并生成数据。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -557,7 +557,7 @@
       "forks": 1112,
       "rank": 39,
       "source": "trending-html",
-      "summary": "面向消费级设备的轻量端侧智能库，50MB 以内支持语音与视觉推理。",
+      "summary": "面向消费级设备的 50MB 以下智能体、语音与视觉推理引擎，兼顾端侧资源限制。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -571,7 +571,7 @@
       "forks": 4260,
       "rank": 40,
       "source": "trending-html",
-      "summary": "Go 语言的对象关系映射库，用链式 API 简化数据库操作与关联管理。",
+      "summary": "Go 语言的 ORM 库，提供模型映射与链式查询接口，简化数据库操作并提升开发效率。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -585,7 +585,7 @@
       "forks": 14338,
       "rank": 41,
       "source": "trending-html",
-      "summary": "开源实时全球情报仪表盘，提供地缘政治、冲突、航运要道、市场与国家风险监控，配套 REST API 和 MCP 服务。",
+      "summary": "开源实时全球情报仪表盘，提供 REST API 与 MCP 服务，追踪地缘政治、冲突、航运要道、市场和国家风险。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -599,7 +599,7 @@
       "forks": 38000,
       "rank": 42,
       "source": "trending-html",
-      "summary": "跨平台的 JavaScript 运行时，让开发者用 JavaScript 编写服务端与命令行程序。",
+      "summary": "Node.js JavaScript 运行时，让开发者用 JavaScript 在服务端构建网络应用。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -613,7 +613,7 @@
       "forks": 2520,
       "rank": 43,
       "source": "trending-html",
-      "summary": "面向大型代码库的高性能构建系统，为多包项目提供增量构建与远程缓存。",
+      "summary": "为编码智能体提供构建系统，用于组织和加速项目构建流程。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -627,7 +627,7 @@
       "forks": 59795,
       "rank": 44,
       "source": "trending-html",
-      "summary": "由 LLM 驱动的多市场股票分析系统，整合行情、新闻与决策看板并支持定时推送。",
+      "summary": "LLM 驱动的多市场股票分析系统，整合行情、实时新闻、决策看板与自动推送，支持低成本定时运行。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -641,7 +641,7 @@
       "forks": 1736,
       "rank": 45,
       "source": "trending-html",
-      "summary": "GitHub Actions 官方动作，用于在 CI 工作流中安装并切换指定版本的 Node.js。",
+      "summary": "GitHub Actions 官方动作，在 CI 工作流中安装并切换指定版本的 Node.js。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -655,7 +655,7 @@
       "forks": 3506,
       "rank": 46,
       "source": "trending-html",
-      "summary": "无需守护进程的 OCI 容器与 Pod 管理工具，支持以普通用户身份运行容器。",
+      "summary": "管理 OCI 容器和 Pod 的工具，支持无守护进程方式运行容器。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -669,7 +669,7 @@
       "forks": 4264,
       "rank": 47,
       "source": "trending-html",
-      "summary": "面向生产环境的开源容器运行时，为 Kubernetes 等平台提供镜像与容器生命周期管理。",
+      "summary": "开放可靠的容器运行时，为容器编排和运行提供底层支撑。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -683,7 +683,7 @@
       "forks": 293,
       "rank": 48,
       "source": "trending-html",
-      "summary": "供 AI 代理使用的技能集合，帮助其处理 Expo 项目及 Expo 应用服务相关任务。",
+      "summary": "面向 Expo 项目与 Expo Application Services 的 AI 智能体技能集合。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -697,7 +697,7 @@
       "forks": 83135,
       "rank": 49,
       "source": "trending-html",
-      "summary": "跨操作系统与平台的 AI 代理工具，可执行实际操作任务。",
+      "summary": "跨操作系统和平台的 AI 智能体工具，强调可实际执行任务。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -711,7 +711,7 @@
       "forks": 8481,
       "rank": 50,
       "source": "trending-html",
-      "summary": "服务网格平台，为微服务提供连接、安全、流量控制与可观测能力。",
+      "summary": "服务网格平台，用于连接、保护、控制和观测微服务。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -725,7 +725,7 @@
       "forks": 7890,
       "rank": 51,
       "source": "trending-html",
-      "summary": "开源 AI 语音工作室，支持声音克隆、听写转写与语音创作，面向内容创作者。",
+      "summary": "开源 AI 语音工作室，支持声音克隆、听写与语音创作，面向需要自建语音工具的创作者。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -739,7 +739,7 @@
       "forks": 6515,
       "rank": 52,
       "source": "trending-html",
-      "summary": "注重隐私的开源笔记应用，支持端到端加密与多端同步，覆盖桌面与移动平台。",
+      "summary": "注重隐私的开源笔记应用，支持多端同步与端到端加密，覆盖桌面和移动平台。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -753,7 +753,7 @@
       "forks": 10760,
       "rank": 53,
       "source": "trending-html",
-      "summary": "让 AI 代理读取并搜索多个社交与内容平台的命令行工具，无需付费 API。",
+      "summary": "让 AI 智能体读取并搜索 Twitter、Reddit、YouTube 等平台内容的命令行工具，无需 API 付费。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -767,7 +767,7 @@
       "forks": 4252,
       "rank": 54,
       "source": "trending-html",
-      "summary": "面向 Web 的异步状态管理与数据请求库，支持 React、Vue、Solid、Svelte。",
+      "summary": "面向 Web 的异步状态管理与数据请求库，提供 React、Vue、Solid、Svelte 多框架绑定。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -781,7 +781,7 @@
       "forks": 970,
       "rank": 55,
       "source": "trending-html",
-      "summary": "Kubernetes 原生的作业队列与调度组件，用于管理批处理任务的排队与资源分配。",
+      "summary": "Kubernetes 原生的作业排队与调度组件，用于管理批处理任务的队列与资源分配。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -795,7 +795,7 @@
       "forks": 18695,
       "rank": 56,
       "source": "trending-html",
-      "summary": "开源数据可视化与探索平台，帮助团队构建图表和交互式仪表盘。",
+      "summary": "开源数据可视化与探索平台，帮助团队连接多种数据源并搭建 BI 看板。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -809,7 +809,7 @@
       "forks": 2808,
       "rank": 57,
       "source": "trending-html",
-      "summary": "轻量级 Kubernetes 发行版，适合边缘、物联网与资源受限环境部署。",
+      "summary": "轻量级 Kubernetes 发行版，适合边缘计算、物联网和资源受限环境部署。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -823,7 +823,7 @@
       "forks": 1234,
       "rank": 58,
       "source": "trending-html",
-      "summary": "基于 OIDC 与 OAuth 2.1 的认证授权基础设施，为 SaaS 与 AI 应用提供多租户、SSO 和 RBAC。",
+      "summary": "基于 OIDC 与 OAuth 2.1 的认证授权基础设施，为 SaaS 和 AI 应用提供多租户、SSO 与 RBAC。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -837,7 +837,7 @@
       "forks": 7668,
       "rank": 59,
       "source": "trending-html",
-      "summary": "可自托管的 WhatsApp CRM 模板，内置共享收件箱、联系人、销售漏斗与自动化。",
+      "summary": "可自托管的 WhatsApp CRM 模板，含共享收件箱、联系人、销售漏斗与无代码自动化。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -848,10 +848,10 @@
       "language": "go",
       "stars": 16499,
       "starsInPeriod": 19,
-      "forks": 1785,
+      "forks": 1786,
       "rank": 60,
       "source": "trending-html",
-      "summary": "便携命令行处理器，可读写转换 YAML、JSON、XML、CSV、TOML 等格式。",
+      "summary": "命令行 YAML、JSON、XML、CSV、TOML 等格式处理器，用于查询和修改配置文件。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -865,7 +865,7 @@
       "forks": 29207,
       "rank": 61,
       "source": "trending-html",
-      "summary": "汇总 Python 生态中各类工具与库的清单，帮助开发者按任务快速找到合适方案。",
+      "summary": "汇总 Python 生态优质库与工具的清单，帮开发者按用途快速找到合适方案。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -879,7 +879,7 @@
       "forks": 826,
       "rank": 62,
       "source": "trending-html",
-      "summary": "C++ 网格优化库，通过压缩与简化让 3D 网格更小、渲染更快。",
+      "summary": "面向图形开发的网格优化库，压缩顶点与索引数据，让模型更小、渲染更快。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -893,7 +893,7 @@
       "forks": 1470,
       "rank": 63,
       "source": "trending-html",
-      "summary": "涵盖入门到进阶的 70 个网络安全实践项目，可供学习、参考或直接复用。",
+      "summary": "收录从入门到进阶的网络安全实战项目，可供学习者参考、复刻与二次开发。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -907,7 +907,7 @@
       "forks": 2086,
       "rank": 64,
       "source": "trending-html",
-      "summary": "开源漏洞管理平台，面向 DevSecOps 团队统一跟踪与治理应用安全风险。",
+      "summary": "开源漏洞统一管理与 DevSecOps 平台，帮助安全团队汇总、跟踪和处置缺陷。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -916,12 +916,12 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "c++",
-      "stars": 4696,
+      "stars": 4698,
       "starsInPeriod": 618,
       "forks": 932,
       "rank": 65,
       "source": "trending-html",
-      "summary": "针对 NVIDIA Blackwell 优化的本地推理引擎，用于在自有硬件上运行模型。",
+      "summary": "针对 NVIDIA Blackwell 显卡优化的本地推理引擎，用于在自有设备上运行大模型。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -935,7 +935,7 @@
       "forks": 20113,
       "rank": 66,
       "source": "trending-html",
-      "summary": "Go 语言官方实现，包含编译器、运行时与标准库，供 Go 开发者使用。",
+      "summary": "Go 语言官方源码仓库，包含编译器、运行时与标准库，供 Go 开发者使用。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -949,7 +949,7 @@
       "forks": 740,
       "rank": 67,
       "source": "trending-html",
-      "summary": "基于 Qwen3.5/3.8 构建的决策模型系列，支持自行训练与本地运行。",
+      "summary": "基于 Qwen 模型的可自训练决策模型系列，支持用户自行训练与本地部署运行。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -963,7 +963,7 @@
       "forks": 19331,
       "rank": 68,
       "source": "trending-html",
-      "summary": "容器生态的协作项目，提供组装容器化系统所需的核心组件与工具链。",
+      "summary": "容器生态的协作开源项目，提供构建和组装容器化系统所需的核心组件。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -977,7 +977,7 @@
       "forks": 11416,
       "rank": 69,
       "source": "trending-html",
-      "summary": "用多个 AI 代理模拟对冲基金团队，探索自动化投资研究与决策流程。",
+      "summary": "用多个 AI 智能体模拟对冲基金投研与交易决策的示例项目，供学习与实验。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -991,7 +991,7 @@
       "forks": 1935,
       "rank": 70,
       "source": "trending-html",
-      "summary": "基于 Go 与 Flutter 的跨平台下载管理器，支持 HTTP、BitTorrent、磁力、HLS、FTP 和 ed2k。",
+      "summary": "基于 Go 与 Flutter 开发的跨平台高速下载器，支持 HTTP、BT、磁力、m3u8 等协议。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -1000,12 +1000,12 @@
       "url": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI \u0026 automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "javascript",
-      "stars": 32873,
+      "stars": 32874,
       "starsInPeriod": 575,
       "forks": 3301,
       "rank": 71,
       "source": "trending-html",
-      "summary": "把任意网站变成命令行工具，复用已登录的 Chrome 供 AI 代理自动化操作，内置 170+ 站点适配器。",
+      "summary": "把网站封装成 CLI 并驱动已登录的 Chrome，为 AI 编程代理提供 170+ 站点适配器与通用浏览器操作。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -1019,7 +1019,7 @@
       "forks": 7436,
       "rank": 72,
       "source": "trending-html",
-      "summary": "汇集 3000+ 可复用 AI 代理技能，支持 Claude Code、Codex、Cursor 等，并提供本地目录检索与方案预览。",
+      "summary": "为 Claude Code、Cursor 等编程代理提供 3000+ 可复用技能，附带本地目录检索与计划预览。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -1033,7 +1033,7 @@
       "forks": 4188,
       "rank": 73,
       "source": "trending-html",
-      "summary": "面向高可用与弹性扩展的云原生分布式 SQL 数据库，支持数据放置位置控制，适合全球化部署的业务系统。",
+      "summary": "云原生分布式 SQL 数据库，主打高可用、弹性扩展与数据放置控制，面向强容灾需求的在线业务。",
       "summaryLang": "zh",
       "summarySource": "model"
     },
@@ -1047,7 +1047,7 @@
       "forks": 15111,
       "rank": 74,
       "source": "trending-html",
-      "summary": "开源的观测与可视化平台，统一展示 Prometheus、Loki、Elasticsearch 等多来源的指标、日志与链路数据。",
+      "summary": "开源可观测性与可视化平台，统一展示 Prometheus、Loki、Elasticsearch 等多源指标、日志与链路。",
       "summaryLang": "zh",
       "summarySource": "model"
     }
